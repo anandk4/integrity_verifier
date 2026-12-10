@@ -14,3 +14,5 @@ Traceback (most recent call last):
 ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
 2026-12-10 13:55:29,086 - INFO - Verified sample.csv | SHA256: 2637a7af85a8a545f1ea5529afe152dfd590c3aba93d934b337ada519687566b
 2026-12-10 13:57:14,067 - INFO - Verified sample.csv | SHA256: 2637a7af85a8a545f1ea5529afe152dfd590c3aba93d934b337ada519687566b
+2026-12-10 14:00:21,647 - INFO - Verified sample.csv | SHA256: 2637a7af85a8a545f1ea5529afe152dfd590c3aba93d934b337ada519687566b
+2026-12-10 14:03:12,969 - INFO - Verified sample.csv | SHA256: 2637a7af85a8a545f1ea5529afe152dfd590c3aba93d934b337ada519687566b
