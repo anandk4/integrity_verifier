@@ -1,0 +1,16 @@
+2026-12-10 13:26:24,609 - WARNING - File not found: D:\skillexamm\data\sample.csv
+2026-12-10 13:27:40,424 - WARNING - File not found: D:\skillexamm\data\sample.csv
+2026-12-10 13:30:05,955 - INFO - Verified sample.csv | SHA256: 2637a7af85a8a545f1ea5529afe152dfd590c3aba93d934b337ada519687566b
+2026-12-10 13:48:54,617 - INFO - Verified sample.csv | SHA256: 2637a7af85a8a545f1ea5529afe152dfd590c3aba93d934b337ada519687566b
+2026-12-10 13:51:39,064 - ERROR - Exception in callback _ProactorBasePipeTransport._call_connection_lost()
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost()>
+Traceback (most recent call last):
+  File "C:\Users\iu713\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\events.py", line 94, in _run
+    self._context.run(self._callback, *self._args)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\iu713\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\proactor_events.py", line 166, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-12-10 13:55:29,086 - INFO - Verified sample.csv | SHA256: 2637a7af85a8a545f1ea5529afe152dfd590c3aba93d934b337ada519687566b
+2026-12-10 13:57:14,067 - INFO - Verified sample.csv | SHA256: 2637a7af85a8a545f1ea5529afe152dfd590c3aba93d934b337ada519687566b
